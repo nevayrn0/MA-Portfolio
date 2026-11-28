@@ -64,6 +64,7 @@ html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:revert}
 html[lang=ar] .ti b[data-l=ar],html[lang=en] .ti b[data-l=en],html[lang=ar] .ti i[data-l=ar],html[lang=en] .ti i[data-l=en]{display:block}
 html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
 
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0a0a0b}.card img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:#111}.card figcaption{padding:12px 14px;font-size:.85rem;color:var(--mut)}.card b{display:block;color:#fff;font-size:1rem}.note{display:block;margin-top:6px;color:#c8cbd1;font-style:normal;font-size:.75rem}.hero-img{width:100%;max-width:340px;border-radius:14px;margin:6px 0 14px;display:block}
 </style>
 </head>
 <body>
@@ -91,20 +92,18 @@ html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
 
 <section id="work">
 <h2 class="rv"><span data-l="en">03 / Selected work</span><span data-l="ar">03 / أعمال مختارة</span></h2>
-<a class="proj rv" href="https://basmet-da3m.vercel.app" target="_blank" rel="noopener">
-<small>01</small><h3>Basmet Da3m</h3>
-<p data-l="en">Official site of the Basmet Da3m initiative: about, achievements, ambassadors and courses, with member accounts and an admin panel.</p>
-<p data-l="ar">الموقع الرسمي لمبادرة بصمة دعم: المبادرة والإنجازات والسفراء والكورسات، مع حسابات أعضاء ولوحة إدارة.</p>
-<div class="tags"><span>Next.js</span><span>Supabase</span><span>RTL</span></div>
-</a>
-<div class="links rv"><a href="https://basmet-da3m.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a><a href="https://github.com/nevayrn0/basmet-demo" target="_blank" rel="noopener"><span data-l="en">Demo code ↗</span><span data-l="ar">كود الديمو ↗</span></a></div>
-<a class="proj rv" href="https://diwan-tarekh.vercel.app" target="_blank" rel="noopener">
-<small>02</small><h3>Diwan Al-Tarikh</h3>
-<p data-l="en">Website of a history initiative: article newspaper, volunteer application form, accept/reject dashboard and a publishing page.</p>
-<p data-l="ar">موقع مبادرة تاريخية: جريدة مقالات، استمارة تطوع، لوحة قبول ورفض، وصفحة نشر.</p>
-<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div>
-</a>
-<div class="links rv"><a href="https://diwan-tarekh.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a><a href="https://github.com/nevayrn0/diwan-demo" target="_blank" rel="noopener"><span data-l="en">Demo code ↗</span><span data-l="ar">كود الديمو ↗</span></a></div>
+<div class="proj rv"><small>01</small><h3>Basmet Da3m</h3><p data-l="en">Full initiative identity: logo, website and app. The site covers about, achievements, ambassadors and courses, with member accounts and an admin panel.</p><p data-l="ar">هوية كاملة لمبادرة بصمة دعم: لوجو وموقع وتطبيق. الموقع فيه المبادرة والإنجازات والسفراء والكورسات، مع حسابات أعضاء ولوحة إدارة.</p><div class="tags"><span>Next.js</span><span>Supabase</span><span>RTL</span><span>Branding</span></div><div class="links"><a href="https://basmet-da3m.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a></div></div>
+<div class="proj rv"><small>02</small><h3>A.C Academy</h3><p data-l="en">Logo for an academy. My first logo, and the one I spent the most time on.</p><p data-l="ar">لوجو لأكاديمية. أول لوجو صممته وأكتر واحد أخد وقت في شغله.</p><img class="hero-img" src="img/ac-academy.jpg" alt="A.C Academy logo" loading="lazy"><div class="tags"><span>Logo</span><span>Branding</span></div></div>
+<div class="proj rv"><small>03</small><h3>Diwan Al-Tarikh</h3><p data-l="en">Website of a history initiative: article newspaper, volunteer application form, accept/reject dashboard and a publishing page.</p><p data-l="ar">موقع مبادرة تاريخية: جريدة مقالات، استمارة تطوع، لوحة قبول ورفض، وصفحة نشر.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div><div class="links"><a href="https://diwan-tarekh.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a></div></div>
+<div class="proj rv"><small>04</small><h3>Payroll Quantix</h3><p data-l="en">Offline Arabic attendance and salary app for Android. Built with Kotlin and Jetpack Compose. Work in progress.</p><p data-l="ar">تطبيق أندرويد أوفلاين بالعربي للحضور والمرتبات. متبني بـ Kotlin وJetpack Compose. لسه تحت التطوير.</p><div class="tags"><span>Kotlin</span><span>Compose</span><span>Android</span><span>Offline</span></div></div>
+<div class="proj rv"><small>05</small><h3>Your Scrub</h3><p data-l="en">Offline point-of-sale program for Windows, built for a real shop.</p><p data-l="ar">برنامج نقطة بيع أوفلاين للويندوز، معمول لمحل حقيقي.</p><div class="tags"><span>Windows</span><span>POS</span><span>Offline</span></div></div>
+<h2 class="rv" style="margin-top:50px"><span data-l="en">More design</span><span data-l="ar">تصميمات أخرى</span></h2><div class="grid">
+<figure class="card rv"><img src="img/app-icon.jpg" alt="App icon" loading="lazy"><figcaption><b>App icon</b><span data-l="en">Icon for an app made for an Iraqi program. My first real job.</span><span data-l="ar">أيقونة لتطبيق لبرنامج عراقي. أول شغل حقيقي ليا.</span></figcaption></figure>
+<figure class="card rv"><img src="img/lst.jpg" alt="LST" loading="lazy"><figcaption><b>LST</b><span data-l="en">Logo concept.</span><span data-l="ar">فكرة لوجو.</span><em class="note"><span data-l="en">Concept</span><span data-l="ar">فكرة</span></em></figcaption></figure>
+<figure class="card rv"><img src="img/sot.jpg" alt="SOT, Summit Organizing Team" loading="lazy"><figcaption><b>SOT, Summit Organizing Team</b><span data-l="en">Logo concept.</span><span data-l="ar">فكرة لوجو.</span><em class="note"><span data-l="en">Concept</span><span data-l="ar">فكرة</span></em></figcaption></figure>
+<figure class="card rv"><img src="img/watch.jpg" alt="Classic Watch" loading="lazy"><figcaption><b>Classic Watch</b><span data-l="en">Social post design.</span><span data-l="ar">تصميم بوست سوشيال.</span><em class="note"><span data-l="en">Training project. The watch artwork is a stock illustration, not my own.</span><span data-l="ar">تمرين. رسمة الساعة ستوك مش من تصميمي.</span></em></figcaption></figure>
+</div>
+<p class="rv" style="margin-top:26px"><a href="https://www.behance.net/Mohammed_Abdeltawab" target="_blank" rel="noopener"><span data-l="en">More on Behance ↗</span><span data-l="ar">المزيد على بيهانس ↗</span></a></p>
 </section>
 
 <section id="path">
@@ -121,9 +120,7 @@ html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
 <h2 class="rv"><span data-l="en">05 / Contact</span><span data-l="ar">05 / تواصل</span></h2>
 <p class="rv" style="font-size:clamp(1.5rem,7vw,2.6rem);font-weight:800;line-height:1.2;margin-bottom:18px"><span data-l="en">Let's build something.</span><span data-l="ar">يلا نبني حاجة.</span></p>
 <a class="big-mail rv" href="mailto:memo.14.12.2003@gmail.com">memo.14.12.2003@gmail.com</a>
-<div class="rv"><a href="https://github.com/nevayrn0">GitHub ↗</a></div>
-<p class="rv" style="margin-top:34px;font-size:.78rem" data-l="en">The original sites' code is private. Published repos are demo copies with sample data.</p>
-<p class="rv" style="margin-top:34px;font-size:.78rem" data-l="ar">كود الموقعين الأصليين خاص. الريبوهات المنشورة نسخ ديمو ببيانات تجريبية.</p>
+<p class="rv" style="margin-bottom:14px"><span data-l="en">Open to freelance work and jobs: social media design, logos, HTML/CSS websites and programs.</span><span data-l="ar">متاح لشغل فريلانس ووظايف: تصميم سوشيال ميديا، لوجوهات، مواقع HTML/CSS وبرامج.</span></p><div class="rv"><a href="https://github.com/nevayrn0">GitHub ↗</a> &nbsp; <a href="https://www.behance.net/Mohammed_Abdeltawab" target="_blank" rel="noopener">Behance ↗</a></div>
 <p class="rv" style="margin-top:14px;font-size:.78rem">© Mohamed Abdeltawab</p>
 </footer>
 
