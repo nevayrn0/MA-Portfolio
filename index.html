@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Abdeltawab | Portfolio</title>
+<meta name="description" content="Portfolio of Mohamed Abdeltawab: graphic designer, junior front-end developer, history student. معرض أعمال محمد عبدالتواب.">
+<style>
+:root{--fg:#f2f2f2;--mut:#8a8f98;--line:#1d1f24}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#000;color:var(--fg);font-family:"Inter","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 16px;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;mix-blend-mode:difference}
+nav a{color:#fff;text-decoration:none;margin-inline-start:12px}
+nav b{font-weight:700;white-space:nowrap}nav div{display:flex;align-items:center;white-space:nowrap}
+#lang{background:none;border:1px solid #555;color:#fff;border-radius:14px;padding:3px 10px;font:inherit;cursor:pointer;margin-inline-start:16px}
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 9vh}
+#fx{position:absolute;inset:0;width:100%;height:100%}
+.dot{position:absolute;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;opacity:0;box-shadow:0 0 24px 4px rgba(255,255,255,.35)}
+.bar{position:absolute;left:50%;width:7px;margin-left:-3.5px;border-radius:3px;background:linear-gradient(#fff,#cfcfcf);opacity:0;height:0}
+.glow{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 62%);opacity:0;pointer-events:none}
+.tw{direction:ltr;unicode-bidi:isolate;position:relative;transform-origin:left center}
+.big{position:relative;font-weight:900;letter-spacing:-.03em;line-height:.95;font-size:clamp(2.4rem,12.6vw,9rem);text-transform:uppercase;white-space:nowrap;min-height:.95em}
+.big span{display:inline-block;background:linear-gradient(180deg,#fff 20%,#6e7177 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding:0 .01em}
+.role{position:relative;margin-top:14px;font-size:clamp(.9rem,3.4vw,1.2rem);opacity:0}
+.role i{color:var(--mut)}
+.sub{position:relative;margin-top:6px;color:var(--mut);font-size:.85rem;opacity:0}
+nav{opacity:0}
+section{padding:90px 22px 10px;max-width:980px;margin:0 auto}
+h2{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:26px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.about{font-size:clamp(1.2rem,4.6vw,2rem);font-weight:600;line-height:1.45;max-width:760px}
+.about em{color:var(--mut);font-style:normal}
+.proj{display:block;border-top:1px solid var(--line);padding:26px 0;color:inherit;text-decoration:none}
+.proj:last-of-type{border-bottom:1px solid var(--line)}
+.proj h3{font-size:clamp(1.6rem,7vw,3rem);font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff,#7d8088);-webkit-background-clip:text;background-clip:text;color:transparent}
+.proj p{color:var(--mut);margin:8px 0 14px;max-width:560px}
+.tags span{display:inline-block;border:1px solid #2a2d33;border-radius:20px;padding:2px 12px;margin:0 6px 6px 0;font-size:.78rem;color:#c8cbd1}
+[dir=rtl] .tags span{margin:0 0 6px 6px}
+.links a{color:#fff;font-size:.85rem;margin-inline-end:18px;text-decoration:none;border-bottom:1px solid #666;padding-bottom:1px}
+.links a:hover{border-color:#fff}
+footer{max-width:980px;margin:0 auto;padding:80px 22px 50px;color:var(--mut);font-size:.85rem}
+footer a{color:#fff}
+.big-mail{display:block;font-size:clamp(1.1rem,5vw,2rem);font-weight:700;color:#fff;margin-bottom:18px;word-break:break-all}
+.rv{opacity:0;transform:translateY(34px)}
+.proj small{color:var(--mut);font-size:.75rem;letter-spacing:.15em}
+.stats{display:flex;gap:10px;margin-top:34px}
+.stats div{flex:1;border:1px solid var(--line);border-radius:14px;padding:16px 12px}
+.stats b{display:block;font-size:2.1rem;font-weight:900;background:linear-gradient(180deg,#fff,#777);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.stats span{font-size:.78rem;color:var(--mut)}
+.chips span{border:1px solid #2a2d33;border-radius:22px;padding:7px 16px;margin:0 8px 10px 0;font-size:.95rem}
+[dir=rtl] .chips span{margin:0 0 10px 8px}
+.tl{border-inline-start:1px solid var(--line);margin-inline-start:6px}
+.ti{position:relative;padding:0 0 30px 22px;display:block}
+[dir=rtl] .ti{padding:0 22px 30px 0}
+.ti::before{content:"";position:absolute;left:-4px;top:8px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff}
+[dir=rtl] .ti::before{left:auto;right:-4px}
+.ti i{font-style:normal;color:var(--mut);font-size:.8rem;letter-spacing:.12em}
+.ti b{font-size:1.1rem;margin:2px 0}
+.ti p{color:var(--mut);font-size:.92rem}
+[data-l]{display:none}
+.chips span:not([data-l]){display:inline-block}
+html[lang=ar] .chips span[data-l=ar],html[lang=en] .chips span[data-l=en]{display:inline-block}
+html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:revert}
+html[lang=ar] .ti b[data-l=ar],html[lang=en] .ti b[data-l=en],html[lang=ar] .ti i[data-l=ar],html[lang=en] .ti i[data-l=en]{display:block}
+html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
+
+</style>
+</head>
+<body>
+<nav id="nav"><b>M. ABDELTAWAB</b><div><a href="#about"><span data-l="en">About</span><span data-l="ar">عني</span></a><a href="#work"><span data-l="en">Work</span><span data-l="ar">أعمالي</span></a><a href="#contact"><span data-l="en">Contact</span><span data-l="ar">تواصل</span></a><button id="lang">العربية</button></div></nav>
+
+<header class="hero" id="home">
+<canvas id="fx"></canvas>
+<div class="glow" id="glow"></div><div class="bar" id="bar"></div><div class="dot" id="dot"></div>
+<div class="tw" id="tw"><div class="big" id="t1" aria-label="Portfolio"></div></div>
+<div class="role" id="role"><span data-l="en">Graphic Designer <i>&amp; Front-end Developer</i></span><span data-l="ar">مصمم جرافيك <i>ومطور واجهات</i></span></div>
+<div class="sub" id="sub">Mohamed Abdeltawab · <span data-l="en">History student, Zagazig University</span><span data-l="ar">طالب تاريخ، آداب الزقازيق</span></div>
+</header>
+
+<section id="about">
+<h2 class="rv"><span data-l="en">01 / About</span><span data-l="ar">01 / عني</span></h2>
+<p class="about rv" data-l="en">I design and build websites for youth initiatives. <em>Administrative coordinator of Diwan Al-Tarikh and site manager of Basmet Da3m. I design on my phone, write HTML and CSS, and keep learning every day.</em></p>
+<p class="about rv" data-l="ar">بصمم وببني مواقع لمبادرات شبابية. <em>المنسق الإداري لديوان تاريخ ومدير موقع بصمة دعم. بصمم من الموبايل وبكتب HTML وCSS، وبتعلم كل يوم.</em></p>
+<div class="stats rv"><div><b>2</b><span data-l="en">Live websites</span><span data-l="ar">مواقع شغالة</span></div><div><b>2</b><span data-l="en">Initiatives</span><span data-l="ar">مبادرات</span></div></div>
+</section>
+
+<section id="skills">
+<h2 class="rv"><span data-l="en">02 / Skills</span><span data-l="ar">02 / المهارات</span></h2>
+<div class="chips rv"><span data-l="en">Graphic design</span><span data-l="ar">تصميم جرافيك</span><span data-l="en">Brand &amp; social media design</span><span data-l="ar">هوية وتصميم سوشيال ميديا</span><span>HTML</span><span>CSS</span><span data-l="en">Responsive &amp; RTL layouts</span><span data-l="ar">تصميم متجاوب وعربي RTL</span><span data-l="en">Team coordination</span><span data-l="ar">تنسيق فرق</span><span data-l="en">Arabic (native) · English (reading)</span><span data-l="ar">عربي (لغتي) · إنجليزي (قراءة)</span></div>
+</section>
+
+<section id="work">
+<h2 class="rv"><span data-l="en">03 / Selected work</span><span data-l="ar">03 / أعمال مختارة</span></h2>
+<a class="proj rv" href="https://basmet-da3m.vercel.app" target="_blank" rel="noopener">
+<small>01</small><h3>Basmet Da3m</h3>
+<p data-l="en">Official site of the Basmet Da3m initiative: about, achievements, ambassadors and courses, with member accounts and an admin panel.</p>
+<p data-l="ar">الموقع الرسمي لمبادرة بصمة دعم: المبادرة والإنجازات والسفراء والكورسات، مع حسابات أعضاء ولوحة إدارة.</p>
+<div class="tags"><span>Next.js</span><span>Supabase</span><span>RTL</span></div>
+</a>
+<div class="links rv"><a href="https://basmet-da3m.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a><a href="https://github.com/nevayrn0/basmet-demo" target="_blank" rel="noopener"><span data-l="en">Demo code ↗</span><span data-l="ar">كود الديمو ↗</span></a></div>
+<a class="proj rv" href="https://diwan-tarekh.vercel.app" target="_blank" rel="noopener">
+<small>02</small><h3>Diwan Al-Tarikh</h3>
+<p data-l="en">Website of a history initiative: article newspaper, volunteer application form, accept/reject dashboard and a publishing page.</p>
+<p data-l="ar">موقع مبادرة تاريخية: جريدة مقالات، استمارة تطوع، لوحة قبول ورفض، وصفحة نشر.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div>
+</a>
+<div class="links rv"><a href="https://diwan-tarekh.vercel.app" target="_blank" rel="noopener"><span data-l="en">Live site ↗</span><span data-l="ar">الموقع ↗</span></a><a href="https://github.com/nevayrn0/diwan-demo" target="_blank" rel="noopener"><span data-l="en">Demo code ↗</span><span data-l="ar">كود الديمو ↗</span></a></div>
+</section>
+
+<section id="path">
+<h2 class="rv"><span data-l="en">04 / Journey</span><span data-l="ar">04 / المسيرة</span></h2>
+<div class="tl">
+<div class="ti rv"><i>2026</i><div><b data-l="en">Administrative Coordinator, Diwan Al-Tarikh</b><b data-l="ar">المنسق الإداري، ديوان تاريخ</b><p data-l="en">Runs the initiative's operations and its website.</p><p data-l="ar">بدير شغل المبادرة وموقعها.</p></div></div>
+<div class="ti rv"><i>2026</i><div><b data-l="en">Site Manager, Basmet Da3m</b><b data-l="ar">مدير موقع بصمة دعم</b><p data-l="en">Owns the initiative's website and content.</p><p data-l="ar">مسؤول عن موقع المبادرة ومحتواه.</p></div></div>
+<div class="ti rv"><i>2023 – 2025</i><div><b data-l="en">Head of Graphic Design Committee, Basmet Da3m</b><b data-l="ar">رئيس لجنة التصميم الجرافيكي، بصمة دعم</b><p data-l="en">Led the design team (2023, then mid-2024 to 2025).</p><p data-l="ar">قاد فريق التصميم (2023 ثم منتصف 2024 حتى 2025).</p></div></div>
+<div class="ti rv"><i data-l="en">Now</i><i data-l="ar">حاليا</i><div><b data-l="en">History, Faculty of Arts, Zagazig University</b><b data-l="ar">قسم التاريخ، كلية الآداب، جامعة الزقازيق</b><p data-l="en">Second-year student.</p><p data-l="ar">طالب بالفرقة الثانية.</p></div></div>
+</div>
+</section>
+
+<footer id="contact">
+<h2 class="rv"><span data-l="en">05 / Contact</span><span data-l="ar">05 / تواصل</span></h2>
+<p class="rv" style="font-size:clamp(1.5rem,7vw,2.6rem);font-weight:800;line-height:1.2;margin-bottom:18px"><span data-l="en">Let's build something.</span><span data-l="ar">يلا نبني حاجة.</span></p>
+<a class="big-mail rv" href="mailto:memo.14.12.2003@gmail.com">memo.14.12.2003@gmail.com</a>
+<div class="rv"><a href="https://github.com/nevayrn0">GitHub ↗</a></div>
+<p class="rv" style="margin-top:34px;font-size:.78rem" data-l="en">The original sites' code is private. Published repos are demo copies with sample data.</p>
+<p class="rv" style="margin-top:34px;font-size:.78rem" data-l="ar">كود الموقعين الأصليين خاص. الريبوهات المنشورة نسخ ديمو ببيانات تجريبية.</p>
+<p class="rv" style="margin-top:14px;font-size:.78rem">© Mohamed Abdeltawab</p>
+</footer>
+
+<script src="portrait-points.js"></script>
+<script>
+(function(){
+var END=location.hash==='#end',REC=location.hash==='#rec';
+var $=function(i){return document.getElementById(i)};
+var hero=$('home'),c=$('fx'),x=c.getContext('2d'),title=$('t1'),tw=$('tw'),dot=$('dot'),bar=$('bar'),glow=$('glow'),role=$('role'),sub=$('sub'),nav=$('nav');
+var cl=function(v,a,b){return Math.max(a||0,Math.min(b==null?1:b,v))},ease=function(p){return 1-Math.pow(1-p,3)},eio=function(p){return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2};
+function rnd(n){var v=Math.sin(n*127.1+311.7)*43758.5453;return v-Math.floor(v)}
+var W,H,dpr=Math.min(devicePixelRatio||1,2),P=[],m={x:-999,y:-999},N=9,spans=[],tumble=[],T1='MOHAMED',T2='PORTFOLIO',G='ABCDEFGHIJKLMNOPQRSTUVWXYZ',cx0=0,cy0=0,bl=22;
+for(var i=0;i<N;i++){var s=document.createElement('span');s.textContent=T2[i];title.appendChild(s);spans.push(s);tumble.push({dx:(rnd(i+1)-.5)*160,dy:(rnd(i+9)-.5)*200,r:(rnd(i+20)-.5)*420});}
+function layout(){
+  W=hero.clientWidth;H=hero.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+  tw.style.transform='none';spans.forEach(function(s,i){s.textContent=T2[i];s.style.opacity=1;s.style.transform='none';s.style.filter='none';});
+  var hr=hero.getBoundingClientRect(),r=title.getBoundingClientRect();
+  // title centre position relative to hero centre
+  var tcx=r.left-hr.left+r.width/2,tcy=r.top-hr.top+r.height/2;
+  cy0=H/2-tcy;bl=r.left-hr.left;build();
+}
+function build(){
+  var R=window.PORTRAIT;if(!R)return;
+  var ph=Math.min(H*0.66,W*1.5),sc=ph/R.h,pw=R.w*sc,ox=(W-pw)/2,oy=H*0.12;
+  P=R.p.map(function(q,i){var hx=ox+q[0]*sc,hy=oy+q[1]*sc;return{hx:hx,hy:hy,sx:rnd(i*3+1)*W,sy:rnd(i*3+2)*H,ph:rnd(i*3+3)*6.28,ox:0,oy:0,vx:0,vy:0,r:(rnd(i*5+4)*1.1+.7)*Math.max(.8,sc*0.9),a:q[2]*(.55+rnd(i*7+5)*.45)};});
+}
+function render(t){
+  // dot + bar (exclamation)
+  var cx=W/2,cy=H/2;
+  var dop=cl(t/0.2)*(1-cl((t-1.3)/0.25));
+  var dy=t<0.3?cy-90:cy-90+(ease(cl((t-0.3)/0.5)))*(90+30);
+  dot.style.top=(dy-7)+'px';dot.style.opacity=dop;
+  var bh=ease(cl((t-0.85)/0.45))*52;
+  bar.style.height=bh+'px';bar.style.top=(cy+30-14-bh-6)+'px';bar.style.opacity=t>0.85?(1-cl((t-1.3)/0.25)):0;
+  glow.style.opacity=cl((t-0.2)/0.6)*(1-cl((t-3.9)/1.2))*0.9;
+  // title letters
+  var show=T1;
+  for(var i=0;i<N;i++){
+    var sp=spans[i],ch,vis=1,tr='none',fl='none';
+    if(t<2.6){ch=i<7?T1[i]:'';var st=1.35+i*0.12,p=ease(cl((t-st)/0.7));
+      if(i>=7)vis=0;else{vis=p;var q=1-p;tr='translate('+(q*tumble[i].dx)+'px,'+(q*tumble[i].dy)+'px) rotate('+(q*tumble[i].r)+'deg) scale('+(.4+.6*p)+')';fl=q>0.02?'blur('+(q*7)+'px)':'none';}}
+    else{var lock=2.95+i*0.085;if(t>=lock)ch=T2[i];else ch=G[Math.floor(rnd(Math.floor(t*20)*13+i)*26)];vis=1;}
+    if(sp.textContent!==ch)sp.textContent=ch;
+    sp.style.opacity=vis;sp.style.transform=tr;sp.style.filter=fl;sp.style.display=(ch===''?'none':'inline-block');
+  }
+  // title moves from centre to bottom-left
+  var mp=eio(cl((t-3.75)/0.75)),sc=1.1-0.1*mp;
+  var cxs=(W-title.offsetWidth*sc)/2-bl;tw.style.transform='translate('+(cxs*(1-mp))+'px,'+(cy0*(1-mp))+'px) scale('+sc+')';
+  role.style.opacity=cl((t-4.3)/0.7);sub.style.opacity=cl((t-4.55)/0.7);nav.style.opacity=cl((t-4.7)/0.6);
+  // particles
+  x.clearRect(0,0,W,H);
+  var A=cl((t-4.4)/1.0),k=eio(cl((t-5.1)/1.8));
+  if(A>0)for(var j=0;j<P.length;j++){var p=P[j];
+    var bx=p.sx+Math.sin(t*.6+p.ph)*16,by=p.sy+Math.cos(t*.5+p.ph)*16;
+    var jit=(1-k)*0+Math.sin(t*3+p.ph)*0.35*k;
+    p.px=bx+(p.hx-bx)*k+jit+p.ox;p.py=by+(p.hy-by)*k+jit+p.oy;
+    x.globalAlpha=p.a*A*(.4+.6*k);x.fillStyle='#dfe3ea';x.fillRect(p.px,p.py,p.r,p.r);}
+}
+function mouse(){
+  for(var j=0;j<P.length;j++){var p=P[j];if(p.px==null)continue;
+    var dx=p.px-m.x,dy=p.py-m.y,dd=dx*dx+dy*dy;if(dd<6400){var f=(80-Math.sqrt(dd))/80;p.vx+=dx*f*.06;p.vy+=dy*f*.06;}
+    p.vx-=p.ox*0.06;p.vy-=p.oy*0.06;p.vx*=.86;p.vy*=.86;p.ox+=p.vx;p.oy+=p.vy;}
+}
+function move(e){var r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;m.x=p.clientX-r.left;m.y=p.clientY-r.top;}
+addEventListener('mousemove',move);addEventListener('touchmove',move,{passive:true});addEventListener('touchend',function(){m.x=m.y=-999;});
+var t0=performance.now(),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function reveal(){var vh=innerHeight;document.querySelectorAll('.rv').forEach(function(e){var r=e.getBoundingClientRect();var p=cl((vh*0.96-r.top)/(vh*0.22));p=ease(p);e.style.opacity=p;e.style.transform='translateY('+((1-p)*34)+'px)';});
+  var sy=scrollY;c.style.transform='translateY('+(sy*0.25)+'px)';c.style.opacity=cl(1-sy/(vh*0.9));}
+addEventListener('scroll',reveal,{passive:true});window.__reveal=reveal;
+window.__render=function(t){render(t);reveal()};
+window.__relayout=layout;
+function loop(now){var t=END||reduce?99:(now-t0)/1000;render(t);reveal();if(t>5.5||REC)mouse();if(!REC)requestAnimationFrame(loop);}
+layout();addEventListener('resize',function(){layout();});
+if(REC){render(0);}else requestAnimationFrame(loop);
+})();
+</script>
+<script>
+var h=document.documentElement,b=document.getElementById('lang');
+b.onclick=function(){var ar=h.lang==='en';h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية';};
+</script>
+</body>
+</html>
