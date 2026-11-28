@@ -68,10 +68,43 @@ html[lang=ar] .ti b[data-l=ar],html[lang=en] .ti b[data-l=en],html[lang=ar] .ti 
 html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0a0a0b}.card img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:#111}.card figcaption{padding:12px 14px;font-size:.85rem;color:var(--mut)}.card b{display:block;color:#fff;font-size:1rem}.note{display:block;margin-top:6px;color:#c8cbd1;font-style:normal;font-size:.75rem}.hero-img{width:100%;max-width:340px;border-radius:14px;margin:6px 0 14px;display:block}
+
+nav{mix-blend-mode:normal!important;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid #15171b;padding:12px 18px;font-size:.78rem;gap:10px}
+nav b{font-size:.82rem;letter-spacing:.06em}
+nav b a{color:#fff;text-decoration:none}
+nav div{display:flex;align-items:center}
+nav .menu a{margin-inline-start:22px;color:#d6d8dc}nav .menu a:hover{color:#fff}
+#lang{margin-inline-start:22px;font-family:inherit;font-size:.78rem}
+#burger{display:none;background:none;border:1px solid #555;border-radius:50%;width:34px;height:34px;margin-inline-start:10px;cursor:pointer;position:relative;flex:none}
+#burger i{position:absolute;left:9px;right:9px;height:2px;background:#fff;transition:.2s}
+#burger i:first-child{top:12px}#burger i:last-child{top:19px}
+nav.open #burger i:first-child{top:16px;transform:rotate(45deg)}nav.open #burger i:last-child{top:16px;transform:rotate(-45deg)}
+.foot{max-width:980px;margin:0 auto;padding:30px 22px 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:18px 30px;justify-content:space-between;align-items:flex-start;color:var(--mut);font-size:.85rem}
+.foot b{display:block;color:#fff;font-size:1rem}
+.foot .fl a{color:#c8cbd1;text-decoration:none;margin-inline-end:20px}.foot .fl a:hover{color:#fff}
+.foot p{flex-basis:100%;font-size:.75rem}
+.links a,.proj a,footer a{color:#fff}
+#work p a{color:#fff;font-size:.9rem;border-bottom:1px solid #666;text-decoration:none}
+@media(max-width:700px){
+#burger{display:block}
+nav .menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:rgba(0,0,0,.96);border-bottom:1px solid #15171b;max-height:0;overflow:hidden;transition:max-height .25s}
+nav.open .menu{max-height:220px}
+nav .menu a{margin:0;padding:15px 22px;border-top:1px solid #15171b;font-size:.95rem}
+#lang{margin-inline-start:auto}
+nav .nr{margin-inline-start:auto}
+section{padding-top:70px}
+.stats{flex-wrap:wrap}.stats div{min-width:96px}
+}
+@media(max-width:380px){nav{padding:10px 12px}nav b{font-size:.68rem;letter-spacing:0}#lang{margin-inline-start:6px;padding:3px 8px}#burger{margin-inline-start:6px}.big{font-size:2.2rem}}
+@media(min-width:701px) and (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1001px){.grid{grid-template-columns:repeat(3,1fr)}section,.foot,footer{padding-left:28px;padding-right:28px}}
+img{max-width:100%}
+h2{font-size:clamp(2.1rem,9.5vw,4rem)!important;letter-spacing:-.02em!important;text-transform:none!important;color:#fff!important;font-weight:900!important;line-height:1.05;margin-bottom:30px!important;padding-bottom:16px!important}
+h2 span{font-weight:900}
 </style>
 </head>
 <body>
-<nav id="nav"><b>MOHAMMED ABDELTAWAB</b><div><a href="#about"><span data-l="en">About</span><span data-l="ar">عني</span></a><a href="#work"><span data-l="en">Work</span><span data-l="ar">أعمالي</span></a><a href="#contact"><span data-l="en">Contact</span><span data-l="ar">تواصل</span></a><button id="lang">العربية</button></div></nav>
+<nav id="nav"><b><a href="#home" style="margin:0">MOHAMMED ABDELTAWAB</a></b><div class="nr"><div class="menu" id="menu"><a href="#about"><span data-l="en">About</span><span data-l="ar">عني</span></a><a href="#work"><span data-l="en">Work</span><span data-l="ar">أعمالي</span></a><a href="#contact"><span data-l="en">Contact</span><span data-l="ar">تواصل</span></a></div><button id="lang">العربية</button><button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></div></nav>
 
 <header class="hero" id="home">
 <canvas id="fx"></canvas>
@@ -124,9 +157,9 @@ html[lang=ar] .ti p[data-l=ar],html[lang=en] .ti p[data-l=en]{display:block}
 <p class="rv" style="font-size:clamp(1.5rem,7vw,2.6rem);font-weight:800;line-height:1.2;margin-bottom:18px"><span data-l="en">Let's build something.</span><span data-l="ar">يلا نبني حاجة.</span></p>
 <a class="big-mail rv" href="mailto:memo.14.12.2003@gmail.com">memo.14.12.2003@gmail.com</a>
 <p class="rv" style="margin-bottom:14px"><span data-l="en">Open to freelance work and jobs: social media design, logos, HTML/CSS websites and programs.</span><span data-l="ar">متاح لشغل فريلانس ووظايف: تصميم سوشيال ميديا، لوجوهات، مواقع HTML/CSS وبرامج.</span></p><div class="rv"><a href="https://github.com/nevayrn0">GitHub ↗</a> &nbsp; <a href="https://www.behance.net/Mohammed_Abdeltawab" target="_blank" rel="noopener">Behance ↗</a></div>
-<p class="rv" style="margin-top:14px;font-size:.78rem">© Mohammed Abdeltawab</p>
 </footer>
 
+<footer class="foot"><div><b>Mohammed Abdeltawab</b><span data-l="en">Graphic designer &amp; front-end developer</span><span data-l="ar">مصمم جرافيك ومطور واجهات</span></div><div class="fl"><a href="mailto:memo.14.12.2003@gmail.com">Email</a><a href="https://www.behance.net/Mohammed_Abdeltawab" target="_blank" rel="noopener">Behance</a><a href="https://github.com/nevayrn0" target="_blank" rel="noopener">GitHub</a><a href="#home"><span data-l="en">Top ↑</span><span data-l="ar">لفوق ↑</span></a></div><p>© 2026 Mohammed Abdeltawab</p></footer>
 <script src="portrait-points.js"></script>
 <script>
 (function(){
@@ -202,7 +235,7 @@ if(REC){render(0);}else requestAnimationFrame(loop);
 </script>
 <script>
 var h=document.documentElement,b=document.getElementById('lang');
-b.onclick=function(){var ar=h.lang==='en';h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية';};
+var nv=document.getElementById('nav'),bg=document.getElementById('burger');bg.onclick=function(){var o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)};document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nv.classList.remove('open')})});b.onclick=function(){var ar=h.lang==='en';h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية';};
 </script>
 </body>
 </html>
